@@ -630,7 +630,23 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
+    "net_colors": {
+      "+3.3V": "rgb(255, 0, 255)",
+      "+5V": "rgb(126, 17, 141)",
+      "+BATT": "rgb(255, 0, 0)",
+      "-BATT": "rgb(113, 41, 0)",
+      "/CURR1-": "rgb(113, 41, 0)",
+      "/CURR2-": "rgb(113, 41, 0)",
+      "/CURR3-": "rgb(113, 41, 0)",
+      "/PHASE1": "rgb(0, 0, 132)",
+      "/PHASE2": "rgb(0, 132, 0)",
+      "/PHASE3": "rgb(132, 132, 0)",
+      "/PhaseMosfets1/PHASE_OUT": "rgb(0, 0, 194)",
+      "/PhaseMosfets2/PHASE_OUT": "rgb(0, 194, 0)",
+      "/PhaseMosfets3/PHASE_OUT": "rgb(194, 194, 0)",
+      "CAN RX": "rgb(194, 194, 48)",
+      "CAN TX": "rgb(97, 194, 97)"
+    },
     "netclass_assignments": null,
     "netclass_patterns": [
       {
@@ -898,7 +914,7 @@
         "uuid": "768a484b-8a27-40cf-8cad-0f63935b1af0"
       }
     ],
-    "used_designators": "L3,D5-6,D8,D15-17,#PWR7,#PWR16,#PWR18-33,#PWR36-40,#PWR42-43,#PWR47,#PWR50-54,#PWR56-58,#PWR60,#PWR62-65,#PWR75,#PWR77,#PWR79,#PWR81,#PWR83-84,#PWR96-97,#PWR99-102,#PWR147,#PWR189-190,#PWR199,C14,C16-19,C21-27,C29,C43,C45-46,C49-50,C56,C64-67,C69-112,R5-17,R21-25,R27-30,R33-35,R37-39,R48,R59,#FLG16-18,J2,J7-9,J11,J24,U5-8,U10,U17-18,FB1-18,H5-21,Q1-18,TH1-3",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
