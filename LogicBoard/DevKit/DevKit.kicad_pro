@@ -135,7 +135,7 @@
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
-        "min_hole_clearance": 0.17,
+        "min_hole_clearance": 0.1,
         "min_hole_to_hole": 0.25,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
@@ -143,10 +143,10 @@
         "min_silk_clearance": 0.0,
         "min_text_height": 0.7,
         "min_text_thickness": 0.08,
-        "min_through_hole_diameter": 0.3,
+        "min_through_hole_diameter": 0.15,
         "min_track_width": 0.0,
         "min_via_annular_width": 0.05,
-        "min_via_diameter": 0.5,
+        "min_via_diameter": 0.25,
         "solder_mask_clearance": 0.0,
         "solder_mask_min_width": 0.0,
         "solder_mask_to_copper_clearance": 0.005,
@@ -514,7 +514,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.1,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -631,6 +631,7 @@
       "version": 5
     },
     "net_colors": {
+      "+15V": "rgb(132, 0, 0)",
       "+3.3V": "rgb(255, 0, 255)",
       "+5V": "rgb(126, 17, 141)",
       "+BATT": "rgb(255, 0, 0)",
@@ -644,6 +645,7 @@
       "/PhaseMosfets1/PHASE_OUT": "rgb(0, 0, 194)",
       "/PhaseMosfets2/PHASE_OUT": "rgb(0, 194, 0)",
       "/PhaseMosfets3/PHASE_OUT": "rgb(194, 194, 0)",
+      "BOOT": "rgb(0, 72, 72)",
       "CAN RX": "rgb(194, 194, 48)",
       "CAN TX": "rgb(97, 194, 97)"
     },
